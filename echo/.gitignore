@@ -1,0 +1,24 @@
+# Object files
+*.o
+*.obj
+*.elf
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug / symbols
+*.dSYM/
+*.pdb
+
+# Dependency files
+*.d
+
+# Core dumps
+core
+core.*
+
+# IDE
+.vscode/
+.idea/

@@ -1,7 +1,7 @@
 CXX      = g++
 CXXFLAGS = -Wall -Wextra -Wpedantic -O2 -std=c++17
-TARGET   = daytime_udp_client
-SRC      = daytime_udp_client.cpp
+TARGET   = daytime_udp
+SRC      = daytime_udp.cpp
 
 all: $(TARGET)
 

@@ -1,7 +1,7 @@
 CXX      = g++
 CXXFLAGS = -Wall -Wextra -Wpedantic -O2 -std=c++17
-TARGET   = echo_tcp_server
-SRC      = echo_tcp_server.cpp
+TARGET   = echo_tcp
+SRC      = echo_tcp.cpp
 
 all: $(TARGET)
 
